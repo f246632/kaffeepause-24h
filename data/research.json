@@ -1,0 +1,217 @@
+{
+  "business_name": "Kaffeepause 24h",
+  "location": {
+    "address": "Lyonel-Feininger-Straße 5, 12627 Berlin",
+    "neighborhood": "Hellersdorf-Marzahn",
+    "nearby_landmark": "Near Hellersdorf U-Bahn station, Helle Mitte shopping center",
+    "coordinates": {
+      "latitude": 52.5377545,
+      "longitude": 13.607225
+    }
+  },
+  "contact": {
+    "phone": "+49 30 97992301",
+    "website": "Not found",
+    "email": "Not found"
+  },
+  "category": {
+    "primary": "Kiosk / Späti (Late-night convenience store)",
+    "secondary": ["Internet Cafe", "24-hour cafe"]
+  },
+  "operating_hours": {
+    "status": "24 hours",
+    "note": "Claims to operate 24/7, though some sources show conflicting information (12:00-22:00). Verification recommended.",
+    "days": "Monday - Sunday"
+  },
+  "social_media": {
+    "instagram": "NOT FOUND - No official Instagram account identified",
+    "facebook": "NOT FOUND - No official Facebook page identified",
+    "other_platforms": "NOT FOUND",
+    "note": "The business does not appear to have an active social media presence on major platforms"
+  },
+  "ratings_and_reviews": {
+    "overall_rating": "4.4 - 4.5 out of 5",
+    "sources": {
+      "restaurant_guru": {
+        "rating": "4.5/5",
+        "total_reviews": 51,
+        "url": "https://restaurantguru.com/Kaffepause-24h-Berlin"
+      },
+      "tripadvisor": {
+        "rating": "4.5/5",
+        "total_reviews": 4,
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187323-d2248943-Reviews-Kaffeepause-Berlin.html"
+      },
+      "google_places": {
+        "rating": "4.4/5",
+        "total_reviews": "Not specified"
+      },
+      "kauperts": {
+        "rating": "0/5",
+        "total_reviews": 0,
+        "note": "No reviews submitted on this platform"
+      }
+    },
+    "customer_reviews": [
+      {
+        "review_number": 1,
+        "text": "TOP Service, nette Chefs!",
+        "translation": "TOP service, nice managers!",
+        "sentiment": "positive",
+        "reviewer": "Unknown",
+        "date": "Not specified",
+        "source": "Aggregated from Restaurant Guru data"
+      },
+      {
+        "review_number": 2,
+        "text": "Always there for us",
+        "sentiment": "positive",
+        "reviewer": "Unknown",
+        "date": "Not specified",
+        "source": "Aggregated from Restaurant Guru data"
+      },
+      {
+        "review_number": 3,
+        "text": "The rescue - one of the few places with an internet cafe and printing services",
+        "sentiment": "positive",
+        "reviewer": "Unknown",
+        "date": "Not specified",
+        "source": "Aggregated from Restaurant Guru data"
+      },
+      {
+        "review_number": 4,
+        "text": "Visitor reviews present mixed opinions regarding additional services, with some expressing satisfaction with the coffee and staff, while others had differing expectations or experiences",
+        "sentiment": "mixed",
+        "reviewer": "Various",
+        "date": "Not specified",
+        "source": "Aggregated from multiple sources"
+      }
+    ],
+    "review_summary": {
+      "positive_aspects": [
+        "TOP service quality",
+        "Friendly management",
+        "Reliable 24-hour operation",
+        "Internet cafe and printing services available",
+        "Budget-friendly prices",
+        "Helpful and accessible staff"
+      ],
+      "areas_mentioned": [
+        "Some mixed opinions on additional services",
+        "Differing customer expectations",
+        "Limited recent feedback and updates"
+      ],
+      "note": "Feedback and information about operating hours and service updates have been lacking over the past year. Recent reviews are limited."
+    }
+  },
+  "menu_information": {
+    "availability": "Limited information available online",
+    "menu_items": "Not specified in online sources",
+    "prices": {
+      "range": "Budget-friendly / Cheaper end of price spectrum",
+      "specific_items": "Not available online",
+      "note": "Falls on the more affordable end, making it attractive for budget-conscious customers"
+    },
+    "specialties": "Not found",
+    "signature_drinks": "Not specified",
+    "dietary_options": "Not specified",
+    "note": "As a kiosk/Späti, likely offers standard convenience store items including coffee, snacks, beverages, and basic food items. Specific menu details not published online."
+  },
+  "services_offered": {
+    "primary_services": [
+      "24-hour kiosk/convenience store",
+      "Coffee and beverages",
+      "Internet cafe",
+      "Printing services"
+    ],
+    "payment_methods": [
+      "Cheques",
+      "NFC mobile payments",
+      "Debit cards",
+      "Various modern payment options"
+    ],
+    "special_features": [
+      "24-hour operation",
+      "Internet access with computers",
+      "Printing and copy services",
+      "Convenient meeting point near U-Bahn station"
+    ]
+  },
+  "accessibility_and_inclusivity": {
+    "wheelchair_accessible": {
+      "parking": true,
+      "seating": true,
+      "toilets": true
+    },
+    "lgbtq_friendly": true,
+    "transgender_safe_space": true,
+    "gender_neutral_toilets": true,
+    "note": "The establishment prides itself on being an inclusive space with comprehensive accessibility features"
+  },
+  "unique_characteristics": {
+    "features": [
+      "One of few 24-hour operations in the Hellersdorf area",
+      "Combines kiosk, cafe, and internet cafe services",
+      "Strong focus on accessibility and inclusivity",
+      "Serves as community meeting point near metro station",
+      "Located in Helle Mitte shopping center area"
+    ],
+    "atmosphere": "Cozy, informal, budget-friendly, community-oriented",
+    "target_audience": "Local residents, late-night visitors, students, travelers needing internet access, budget-conscious customers"
+  },
+  "additional_context": {
+    "operational_status": "Active (as of search date)",
+    "special_events": "Not found",
+    "seasonal_offerings": "Not specified",
+    "history": "Not available",
+    "owner_information": "Described as 'nette Chefs' (nice managers) by customers",
+    "notes": [
+      "Information about the business online is limited and sometimes conflicting",
+      "The business does not maintain an active online presence or social media",
+      "Recent updates and feedback have been lacking in the past year",
+      "Operating hours show discrepancies between sources (24h vs 12:00-22:00)",
+      "Functions primarily as a neighborhood kiosk/Späti with extended services",
+      "The business appears to be a local, community-focused establishment rather than a trendy cafe"
+    ]
+  },
+  "data_quality_assessment": {
+    "social_media_profiles": "INCOMPLETE - No profiles found",
+    "reviews_and_ratings": "PARTIAL - Aggregated ratings available, but individual review text limited",
+    "menu_information": "INCOMPLETE - No detailed menu or pricing found",
+    "contact_information": "VERIFIED - Phone and address confirmed across multiple sources",
+    "operating_hours": "CONFLICTING - Multiple sources show different hours",
+    "overall_data_quality": "LIMITED - Business has minimal online presence"
+  },
+  "research_metadata": {
+    "research_date": "2025-10-24",
+    "sources_consulted": [
+      "Restaurant Guru",
+      "TripAdvisor",
+      "KAUPERTS Berlin",
+      "nochoffen.de",
+      "speisen.com",
+      "oeffnungszeitenbuch.de",
+      "Google Maps (attempted)",
+      "Multiple web searches"
+    ],
+    "limitations": [
+      "Google Maps reviews could not be accessed due to consent redirects",
+      "Restaurant Guru detailed reviews unavailable (503 errors)",
+      "No social media presence identified",
+      "Limited menu and pricing information",
+      "Most sources provide aggregated data rather than detailed reviews",
+      "Business website non-existent or not found"
+    ],
+    "verification_status": "Data compiled from multiple secondary sources. Direct verification recommended for critical information."
+  },
+  "recommendations_for_further_research": [
+    "Visit the location in person to verify operating hours",
+    "Contact the business directly at +49 30 97992301 for menu and services",
+    "Check if business has recently created social media accounts",
+    "Request menu and pricing information directly",
+    "Verify 24-hour operation claim",
+    "Take photos of actual premises and offerings",
+    "Conduct interviews with regular customers",
+    "Check local Berlin directories and community forums for additional reviews"
+  ]
+}
